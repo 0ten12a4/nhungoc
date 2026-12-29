@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
@@ -83,6 +83,29 @@
 
   </main>
 
+  <!-- V. Câu lạc bộ: vòng đu quay 5 cabin -->
+  <section class="fair reveal" id="cau-lac-bo">
+    <div class="node">V</div>
+    <h2>Một số câu lạc bộ thú vị của Trường THPT Hòn Gai</h2>
+    <p class="fair__hint">Bấm vào từng cabin để vòng quay đưa câu lạc bộ đó lên đỉnh</p>
+    <div class="wheel">
+      <div class="wheel__frame" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        <button type="button" class="cabin on" style="--i:0" aria-controls="clb-nhay" aria-pressed="true"><img src="assets/images/clubs/nhay.webp" alt="Ảnh sáu bạn Đội Nhảy đứng hai hàng, cùng tạo dáng tay" width="1200" height="800" loading="lazy" decoding="async"><span>Đội Nhảy</span></button>
+        <button type="button" class="cabin" style="--i:1" aria-controls="clb-sage" aria-pressed="false"><img src="assets/images/clubs/sage.webp" alt="Ảnh đại diện SAGE Club vẽ người tóc hồng đội mũ trắng cưỡi ngựa" width="960" height="960" loading="lazy" decoding="async"><span>SAGE Club</span></button>
+        <button type="button" class="cabin" style="--i:2" aria-controls="clb-art" aria-pressed="false"><img src="assets/images/clubs/art.webp" alt="Ảnh đại diện Art Club chữ Gen10 trắng nổi trên nền đỏ sẫm" width="1200" height="1200" loading="lazy" decoding="async"><span>Art Club</span></button>
+        <button type="button" class="cabin" style="--i:3" aria-controls="clb-sdm" aria-pressed="false"><img src="assets/images/clubs/sdm.webp" alt="Logo SDM Hòn Gai có máy bay giấy lượn quanh quả cầu tối màu" width="960" height="960" loading="lazy" decoding="async"><span>SDM Hòn Gai</span></button>
+        <button type="button" class="cabin" style="--i:4" aria-controls="clb-thanhnien" aria-pressed="false"><img src="assets/images/clubs/thanhnien.webp" alt="Logo Đội Thanh niên xung kích THPT Hòn Gai có cờ đỏ sao vàng và dải ruy băng hồng" width="1200" height="1200" loading="lazy" decoding="async"><span>Đội Thanh niên xung kích</span></button>
+      <div class="hub" aria-live="polite">
+        <article class="ride on" id="clb-nhay"><h3>Đội Nhảy</h3><small>Nhảy hiện đại</small><p>Có những bài nhạc nghe thôi chưa đủ, phải nhảy mới đã. Đội Nhảy dành cho các bạn thích nhảy hiện đại, cùng học bài, sửa động tác và khớp nhau từng nhịp. Tham gia đội, bạn khỏe hơn, bắt nhạc tốt hơn, có thêm hội bạn thân và dạn dĩ hơn khi đứng trước đông người.</p></article>
+        <article class="ride" id="clb-sage"><h3>SAGE Club</h3><small>Giới tính và nâng cao nhận thức về giới</small><p>Hiểu về giới cũng là một cách để thương mình và thương người khác. SAGE Club đi cùng chủ đề giới tính và nâng cao nhận thức về giới. Đến đây, bạn có thể gỡ dần những hiểu lầm hay gặp, học cách đặt ranh giới lành mạnh, biết lắng nghe và nói chuyện văn minh hơn.</p></article>
+        <article class="ride" id="clb-art"><h3>Art Club</h3><small>Hội họa và sáng tạo nghệ thuật</small><p>Một hộp màu, một ý tưởng hơi kỳ lạ, thế là đủ để bắt đầu. Art Club dành cho hội họa và sáng tạo nghệ thuật, không đòi hỏi bạn phải vẽ thật giỏi. Bạn sẽ được thử nghiệm thoải mái, nuôi trí tưởng tượng, kiên nhẫn hơn với chi tiết và vui khi thấy tác phẩm của mình thành hình.</p></article>
+        <article class="ride" id="clb-sdm"><h3>SDM Hòn Gai</h3><small>Đội cờ đỏ</small><p>Một ngôi trường gọn gàng, đúng giờ có phần góp sức của đội cờ đỏ, tức SDM Hòn Gai. Vào đội, bạn học cách quan sát, ghi nhận trung thực và nhắc bạn bè sao cho nhẹ nhàng mà vẫn hiệu quả. Dần dần, chính bạn cũng sống ngăn nắp và có trách nhiệm hơn.</p></article>
+        <article class="ride" id="clb-thanhnien"><h3>Đội Thanh niên xung kích</h3><small>Hoạt động thanh niên xung kích</small><p>Thích cảm giác xắn tay áo làm việc cùng một nhóm đông vui? Đội Thanh niên xung kích có lẽ hợp với bạn. Qua các hoạt động xung kích, bạn tập tính chủ động, sự bền bỉ, cách chia sẻ việc khó và xử lý việc phát sinh, lại có thêm nhiều kỷ niệm đáng nhớ thời đi học.</p></article>
+      </div>
+    </div>
+    <div class="fair__nav"><button type="button" data-step="-1">← Trước</button><span>1 / 5</span><button type="button" data-step="1">Tiếp →</button></div>
+  </section>
+
   <footer>© 2026 <b>Nguyễn Như Ngọc</b> · Cảm ơn bạn đã ghé thăm!</footer>
 
   <script>
@@ -95,6 +118,28 @@
         });
       }, { threshold: 0.1 });
       els.forEach(function (e) { io.observe(e); });
+    })();
+
+    // Vòng đu quay: đưa cabin được chọn lên đỉnh theo đường ngắn nhất
+    (function () {
+      var fair = document.getElementById('cau-lac-bo'), wheel = fair.querySelector('.wheel');
+      var cabins = [].slice.call(fair.querySelectorAll('.cabin')), rides = fair.querySelectorAll('.ride');
+      var count = fair.querySelector('.fair__nav span'), n = cabins.length, now = 0, turn = 0;
+      function go(to) {
+        to = (to + n) % n;
+        var d = to - now;
+        if (d > n / 2) d -= n;
+        if (d < -n / 2) d += n;
+        turn -= d; now = to;
+        wheel.style.setProperty('--turn', turn);
+        cabins.forEach(function (c, k) { c.classList.toggle('on', k === now); c.setAttribute('aria-pressed', k === now); });
+        rides.forEach(function (r, k) { r.classList.toggle('on', k === now); });
+        count.textContent = (now + 1) + ' / ' + n;
+      }
+      cabins.forEach(function (c, k) { c.addEventListener('click', function () { go(k); }); });
+      fair.querySelectorAll('[data-step]').forEach(function (b) {
+        b.addEventListener('click', function () { go(now + Number(b.dataset.step)); });
+      });
     })();
   </script>
 </body>
